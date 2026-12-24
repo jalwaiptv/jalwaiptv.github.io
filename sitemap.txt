@@ -7,3 +7,4 @@ https://jalwaiptv.github.io/docs/buffering-troubleshooting.html
 https://jalwaiptv.github.io/docs/faq.html
 https://jalwaiptv.github.io/docs/indian-iptv-audio-subtitles-usa-uk.html
 https://jalwaiptv.github.io/docs/indian-iptv-catch-up-tv-usa-uk.html
+https://jalwaiptv.github.io/docs/indian-iptv-uk-tv-licence.html
