@@ -12,3 +12,4 @@ https://jalwaiptv.github.io/docs/iptv-guide-missing-epg-listings.html
 https://jalwaiptv.github.io/docs/iptv-on-roku-device-compatibility.html
 https://jalwaiptv.github.io/docs/iptv-audio-out-of-sync-fire-tv-google-tv.html
 https://jalwaiptv.github.io/docs/iptv-picture-zoomed-in-cut-off-tv-aspect-ratio.html
+https://jalwaiptv.github.io/docs/iptv-on-projector-hdmi-app-setup.html
