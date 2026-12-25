@@ -10,3 +10,4 @@ https://jalwaiptv.github.io/docs/indian-iptv-catch-up-tv-usa-uk.html
 https://jalwaiptv.github.io/docs/indian-iptv-uk-tv-licence.html
 https://jalwaiptv.github.io/docs/iptv-guide-missing-epg-listings.html
 https://jalwaiptv.github.io/docs/iptv-on-roku-device-compatibility.html
+https://jalwaiptv.github.io/docs/iptv-audio-out-of-sync-fire-tv-google-tv.html
