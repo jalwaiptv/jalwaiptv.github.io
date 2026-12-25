@@ -15,3 +15,4 @@ https://jalwaiptv.github.io/docs/iptv-picture-zoomed-in-cut-off-tv-aspect-ratio.
 https://jalwaiptv.github.io/docs/iptv-on-projector-hdmi-app-setup.html
 https://jalwaiptv.github.io/docs/iptv-app-keeps-crashing-fire-tv-google-tv.html
 https://jalwaiptv.github.io/docs/iptv-motion-judder-apple-tv-match-frame-rate.html
+https://jalwaiptv.github.io/docs/iptv-talking-menu-voiceview-talkback-audio-description.html
