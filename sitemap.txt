@@ -17,3 +17,4 @@ https://jalwaiptv.github.io/docs/iptv-app-keeps-crashing-fire-tv-google-tv.html
 https://jalwaiptv.github.io/docs/iptv-motion-judder-apple-tv-match-frame-rate.html
 https://jalwaiptv.github.io/docs/iptv-talking-menu-voiceview-talkback-audio-description.html
 https://jalwaiptv.github.io/docs/indian-iptv-tv-guide-time-zone-usa-uk.html
+https://jalwaiptv.github.io/docs/iptv-sound-but-no-picture-black-screen.html
