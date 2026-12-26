@@ -18,3 +18,4 @@ https://jalwaiptv.github.io/docs/iptv-motion-judder-apple-tv-match-frame-rate.ht
 https://jalwaiptv.github.io/docs/iptv-talking-menu-voiceview-talkback-audio-description.html
 https://jalwaiptv.github.io/docs/indian-iptv-tv-guide-time-zone-usa-uk.html
 https://jalwaiptv.github.io/docs/iptv-sound-but-no-picture-black-screen.html
+https://jalwaiptv.github.io/docs/iptv-airplay-iphone-smart-tv-not-working.html
