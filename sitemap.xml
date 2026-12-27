@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jalwaiptv.github.io/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://jalwaiptv.github.io/docs/getting-started.html</loc>
@@ -111,5 +111,9 @@
   <url>
     <loc>https://jalwaiptv.github.io/docs/iptv-on-windows-mac-laptop-browser-app.html</loc>
     <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://jalwaiptv.github.io/docs/jiohotstar-on-sky-q-glass-stream-uk.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
