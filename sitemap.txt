@@ -23,3 +23,4 @@ https://jalwaiptv.github.io/docs/iptv-hotel-wifi-roku-chromecast.html
 https://jalwaiptv.github.io/docs/iptv-works-mobile-data-not-home-wifi.html
 https://jalwaiptv.github.io/docs/iptv-remote-volume-power-not-working.html
 https://jalwaiptv.github.io/docs/iptv-volume-changes-between-channels.html
+https://jalwaiptv.github.io/docs/iptv-subtitles-too-small-caption-size-style.html
