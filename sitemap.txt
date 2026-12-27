@@ -25,3 +25,4 @@ https://jalwaiptv.github.io/docs/iptv-remote-volume-power-not-working.html
 https://jalwaiptv.github.io/docs/iptv-volume-changes-between-channels.html
 https://jalwaiptv.github.io/docs/iptv-subtitles-too-small-caption-size-style.html
 https://jalwaiptv.github.io/docs/iptv-picture-but-no-sound-tv-audio-format.html
+https://jalwaiptv.github.io/docs/iptv-on-windows-mac-laptop-browser-app.html
